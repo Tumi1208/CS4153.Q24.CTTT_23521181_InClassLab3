@@ -1,0 +1,32 @@
+<resources>
+    <string-array name="basic_list_items">
+        <item>Da Nang</item>
+        <item>Ho Chi Minh City</item>
+        <item>Ha Noi</item>
+        <item>Can Tho</item>
+        <item>Hue</item>
+        <item>Nha Trang</item>
+    </string-array>
+
+    <string-array name="user_names">
+        <item>Alice Johnson</item>
+        <item>Brian Lee</item>
+        <item>Catherine Smith</item>
+        <item>David Nguyen</item>
+        <item>Emma Davis</item>
+        <item>Frank Miller</item>
+        <item>Grace Wilson</item>
+        <item>Henry Tran</item>
+    </string-array>
+
+    <string-array name="user_hometowns">
+        <item>New York</item>
+        <item>Los Angeles</item>
+        <item>Chicago</item>
+        <item>Houston</item>
+        <item>Seattle</item>
+        <item>Boston</item>
+        <item>Denver</item>
+        <item>San Jose</item>
+    </string-array>
+</resources>

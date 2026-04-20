@@ -1,0 +1,20 @@
+# Android / Gradle
+.gradle/
+/build/
+*/build/
+
+# Local machine config
+local.properties
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Generated files
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
